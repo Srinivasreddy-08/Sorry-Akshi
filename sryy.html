@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sorry ❤️</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #ff9a9e, #fad0c4);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .container {
+      background: white;
+      padding: 40px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    h1 {
+      color: #ff4d6d;
+    }
+
+    a {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 25px;
+      text-decoration: none;
+      background: #ff4d6d;
+      color: white;
+      border-radius: 8px;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+
+    a:hover {
+      background: #e63956;
+    }
+
+    .message {
+      display: none;
+      margin-top: 20px;
+      font-size: 18px;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>I am Sorry ❤️Akshitha Reddy Garu</h1>
+
+    <a href="#" onclick="showMessage()">Click Here</a>
+
+    <p class="message" id="sorryMessage">
+      I am really sorry.For the rude behaviour. You mean a lot to me ❤️ Please forgive me. 
+    </p>
+  </div>
+
+  <script>
+    function showMessage() {
+      document.getElementById("sorryMessage").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
